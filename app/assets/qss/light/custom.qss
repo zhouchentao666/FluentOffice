@@ -1,0 +1,90 @@
+/* 自定义补充规则（light）
+ * Primary 按钮配色参照原库 PrimaryPushButton 的 setCustomStyleSheet */
+
+QPushButton[primary=true] {
+    color: white;
+    background-color: --ThemeColorPrimary;
+    border: 1px solid --ThemeColorPrimary;
+    border-radius: 5px;
+    padding: 5px 12px 6px 12px;
+    outline: none;
+}
+
+QPushButton[primary=true]:hover {
+    background-color: --ThemeColorLight1;
+    border-color: --ThemeColorLight1;
+}
+
+QPushButton[primary=true]:pressed {
+    background-color: --ThemeColorDark1;
+    border-color: --ThemeColorDark1;
+}
+
+/* Fluent 风格下拉菜单（需配合 WA_TranslucentBackground） */
+QMenu {
+    background-color: #f9f9f9;
+    padding: 4px 0px;
+    outline: none;
+}
+
+QMenu::item {
+    padding: 6px 30px 7px 10px;
+    margin: 0px 4px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #1a1a1a;
+    background: transparent;
+}
+
+QMenu::item:selected {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+QMenu::item:pressed {
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+QMenu::separator {
+    height: 1px;
+    background: rgba(0, 0, 0, 0.06);
+    margin: 4px 10px;
+}
+
+QMenu::icon {
+    padding-left: 8px;
+}
+
+/* 记事本式菜单栏（Fluent 化） */
+QMenuBar {
+    background: transparent;
+    border: none;
+    padding: 0px 4px;
+    spacing: 0px;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 4px 10px;
+    margin: 3px 1px;
+    border-radius: 5px;
+    color: #1a1a1a;
+}
+
+QMenuBar::item:selected {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+QMenuBar::item:pressed {
+    background: rgba(0, 0, 0, 0.04);
+}
+
+/* 对话框样式移至 dialog.qss（Fluent ContentDialog 体系） */
+
+/* 主窗口与内容区底色 */
+QMainWindow, QStackedWidget, QStackedWidget > QWidget {
+    background-color: #f9f9f9;
+}
+
+QScrollArea {
+    background-color: transparent;
+}

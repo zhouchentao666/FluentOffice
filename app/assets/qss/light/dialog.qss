@@ -1,0 +1,48 @@
+/* Fluent 对话框（移植自 PyQt-Fluent-Widgets dialog.qss，亮色） */
+
+/* 原生对话框（文件/字体/打印）与消息框统一白底 */
+QDialog {
+    background-color: white;
+}
+
+/* FluentDialog 遮罩窗口本身保持透明（卡片与遮罩自绘） */
+QDialog#fluentMaskWindow {
+    background: transparent;
+}
+
+/* 圆角卡片：WinUI ContentDialog 样式 */
+QDialog#fluentMaskWindow #centerWidget {
+    border: 1px solid rgb(144, 144, 142);
+    border-radius: 10px;
+    background-color: white;
+}
+
+/* 标题 20px / 正文 14px（仅作用于 FluentDialog 内的 QLabel） */
+QDialog#fluentMaskWindow QLabel {
+    background-color: transparent;
+    color: black;
+    border: none;
+}
+
+QDialog#fluentMaskWindow QLabel#titleLabel {
+    font: 20px 'Microsoft YaHei UI', 'Microsoft YaHei';
+    font-weight: 600;
+    padding: 0;
+}
+
+QDialog#fluentMaskWindow QLabel#contentLabel {
+    padding: 0;
+    font-size: 14px;
+    border: none;
+    selection-background-color: --ThemeColorLight1;
+    selection-color: white;
+}
+
+/* 底部按钮条：略灰底色 + 顶部分隔线，下侧两角随卡片圆角 */
+QDialog#fluentMaskWindow #buttonGroup {
+    background-color: rgb(243, 243, 243);
+    border: none;
+    border-top: 1px solid rgb(229, 229, 229);
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+}

@@ -1,0 +1,90 @@
+/* 自定义补充规则（dark） */
+
+QPushButton[primary=true] {
+    color: white;
+    background-color: --ThemeColorPrimary;
+    border: 1px solid --ThemeColorPrimary;
+    border-radius: 5px;
+    padding: 5px 12px 6px 12px;
+    outline: none;
+}
+
+QPushButton[primary=true]:hover {
+    background-color: --ThemeColorLight1;
+    border-color: --ThemeColorLight1;
+}
+
+QPushButton[primary=true]:pressed {
+    background-color: --ThemeColorDark1;
+    border-color: --ThemeColorDark1;
+}
+
+/* Fluent 风格下拉菜单：不加 border-radius/border ——
+   Win11 DWM 为弹出窗口原生绘制圆角 + 1px 细边框 + 投影 */
+QMenu {
+    background-color: #2c2c2c;
+    padding: 4px 0px;
+    outline: none;
+}
+
+QMenu::item {
+    padding: 6px 30px 7px 10px;
+    margin: 0px 4px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #ffffff;
+    background: transparent;
+}
+
+QMenu::item:selected {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+QMenu::item:pressed {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+QMenu::separator {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.08);
+    margin: 4px 10px;
+}
+
+QMenu::icon {
+    padding-left: 8px;
+}
+
+/* 记事本式菜单栏 */
+QMenuBar {
+    background: transparent;
+    border: none;
+    padding: 0px 4px;
+    spacing: 0px;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 4px 10px;
+    margin: 3px 1px;
+    border-radius: 5px;
+    color: #ffffff;
+}
+
+QMenuBar::item:selected {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+QMenuBar::item:pressed {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* 对话框样式移至 dialog.qss（Fluent ContentDialog 体系） */
+
+/* 主窗口与内容区底色（暗色） */
+QMainWindow, QStackedWidget, QStackedWidget > QWidget {
+    background-color: #202020;
+}
+
+QScrollArea {
+    background-color: transparent;
+}

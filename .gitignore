@@ -1,0 +1,12 @@
+# 第三方参考项目（体积过大，不入库）
+/calligra-26.08.3/
+/PDF4QT-master/
+/PyQt-Fluent-Widgets-master/
+/SweetPDF-main/
+/Typedown-main/
+
+# 构建产物
+app/build/
+*.obj
+*.exe
+*.user
